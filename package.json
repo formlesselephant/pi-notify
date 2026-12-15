@@ -1,0 +1,51 @@
+{
+  "name": "pi-notify",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "formlesselephant",
+  "description": "Ghostty OSC 777 and macOS native desktop notifications when Pi waits on a prompt or finishes a long unmonitored turn",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/formlesselephant/pi-notify.git"
+  },
+  "homepage": "https://github.com/formlesselephant/pi-notify#readme",
+  "bugs": {
+    "url": "https://github.com/formlesselephant/pi-notify/issues"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "files": [
+    "index.ts",
+    "src",
+    "macos/PiNotify.swift",
+    "macos/build.sh",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "@types/node": "^22.0.0",
+    "@earendil-works/pi-coding-agent": "~1.5.0"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "notify",
+    "osc777",
+    "ghostty"
+  ]
+}
